@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasper</title>
+    <link rel="icon" href="images/ksper.png">
+    <!-- Render All Elements Normally (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <!-- Font Awesome Library (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Devicon Library (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300..800&family=Noto+Sans+Arabic:wght@300..800&family=Noto+Sans:ital,wght@0,300..800;1,300..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <!-- Main Template CSS Files (Cascade Order) -->
+    <link rel="stylesheet" href="css/root.css">
+    <link rel="stylesheet" href="css/kasper.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- Template JS -->
+    <script src="js/kasper.js" defer></script>
+</head>
+<body>
+    <!-- Start Header -->
+    <header>
+        <div class="container">
+            <a href="#home" class="logo" aria-label="Kasper Home">
+                <img src="images/logo.png" alt="Kasper logo">
+            </a>
+            <nav class="links" aria-label="Primary Navigation">
+                <ul id="navMenu">
+                    <li><a href="#home" class="nav-link home">Home</a></li>
+                    <li><a href="#services" class="nav-link services">Services</a></li>
+                    <li><a href="#design" class="nav-link design-link">Design</a></li>
+                    <li><a href="#portfolio" class="nav-link portfolio-link">Portfolio</a></li>
+                    <li><a href="#contact" class="nav-link contact">Contact</a></li>
+                    <li><a href="#about" class="nav-link about">About</a></li>
+                </ul>
+                <button type="button" class="search-btn" id="searchOpenBtn" aria-label="Search">
+                    <i class="fas fa-search search" aria-hidden="true"></i>
+                </button>
+                <button type="button" class="menu-btn" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <i class="fas fa-bars menu" aria-hidden="true"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+    <!-- End Header -->
+
+    <!-- Start Landing -->
+    <section class="landing" id="home">
+        <div class="overlay"></div>
+        <div class="text">
+            <h1>Hello World!<br>We are Kasper, we make art.</h1>
+            <p>From structured layouts to smooth interactions, every detail is built to feel effortless across screens and hold up under real use.</p>
+        </div>
+    </section>
+    <!-- End Landing -->
+
+    <!-- Start Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="main-heading">
+                <h2>Services</h2>
+                <p>Practical solutions built around clean interfaces, dependable code, and smooth user flow across every screen.</p>
+            </div>
+            <div class="services-container">
+                <div class="box">
+                    <i class="fa-solid fa-desktop" aria-hidden="true"></i>
+                    <div class="text">
+                        <h3>Pixels With Purpose</h3>
+                        <p>Layouts crafted to breathe, guide the eye naturally, and feel effortless on every screen size.</p>
+                    </div>
+                </div>
+                <div class="box">
+                    <i class="fa-solid fa-user-gear" aria-hidden="true"></i>
+                    <div class="text">
+                        <h3>Built to Move Fast</h3>
+                        <p>Lightweight structure and sharp attention to detail so pages load quick and interactions feel instant.</p>
+                    </div>
+                </div>
+                <div class="box">
+                    <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+                    <div class="text">
+                        <h3>Code That Holds Together</h3>
+                        <p>Thoughtful architecture from surface to core, keeping every piece connected, tidy, and ready to scale.</p>
+                    </div>
+                </div>
+                <div class="box">
+                    <i class="fa-solid fa-camera" aria-hidden="true"></i>
+                    <div class="text">
+                        <h3>Made for Real Humans</h3>
+                        <p>Clear flows, readable rhythm, and small touches that turn first-time visitors into regulars.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End Services -->
+
+    <!-- Start Design -->
+    <section class="design" id="design">
+        <div class="image" aria-hidden="true"></div>
+        <div class="text">
+            <h2>Our design comes with...</h2>
+            <ul>
+                <li><i class="fa-solid fa-desktop" aria-hidden="true"></i>Responsive Design</li>
+                <li><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>Modern And Clean Design</li>
+                <li><i class="fa-solid fa-code" aria-hidden="true"></i>Clean Code</li>
+                <li><i class="fa-solid fa-globe" aria-hidden="true"></i>Browser Friendly</li>
+            </ul>
+        </div>
+    </section>
+    <!-- End Design -->
+
+    <!-- Start Portfolio -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="main-heading">
+                <h2>Portfolio</h2>
+                <p>Selected visual design, photo retouching, brand identity, social campaigns, and motion work.</p>
+            </div>
+        </div>
+
+        <div class="imgs-container">
+            <div class="box" data-category="photoshop" data-sub="compositing">
+                <a class="box-link" href="pages/product/product.html">
+                    <span class="card-tag">Photoshop</span>
+                    <img src="images/product.jpg" alt="Surreal product compositing">
+                    <div class="caption">
+                        <h4><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Surreal Product Compositing</h4>
+                        <p>Multi-layer lighting integration, realistic shadows, atmospheric haze, and seamless edge blending for a flagship launch.</p>
+                        <p>Built for e-commerce hero banners and print billboards with non-destructive masks and smart objects.</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="box" data-category="branding" data-sub="packaging">
+                <a class="box-link" href="pages/coffee/coffee.html">
+                    <span class="card-tag">Branding</span>
+                    <img src="images/coffee.jpg" alt="Roastery visual identity">
+                    <div class="caption">
+                        <h4><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> Specialty Roastery Identity</h4>
+                        <p>Complete brand mark, custom typography pairing, pouch packaging die-lines, and tactile paper mockups.</p>
+                        <p>Delivered with a clear grid system covering retail shelves, shipping boxes, and cafe signage.</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="box" data-category="social" data-sub="carousels">
+                <a class="box-link" href="pages/social/social.html">
+                    <span class="card-tag">Social Media</span>
+                    <img src="images/social.png" alt="Fitness launch carousels">
+                    <div class="caption">
+                        <h4><i class="fa-solid fa-images" aria-hidden="true"></i> Launch Carousel System</h4>
+                        <p>Cohesive Instagram and LinkedIn carousel templates designed to boost swipe-through rates and save metrics.</p>
+                        <p>Includes modular headline hierarchy, data callouts, and dark/light variants for rapid campaign rollout.</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="box" data-category="motion" data-sub="promo-reels">
+                <a class="box-link" href="pages/color/color.html">
+                    <span class="card-tag">Motion</span>
+                    <img src="images/color.jpg" alt="Product reel keyframes">
+                    <div class="caption">
+                        <h4><i class="fa-solid fa-clapperboard" aria-hidden="true"></i> 30-Second Launch Reel</h4>
+                        <p>Fast-paced transitions, kinetic callouts, and beat-matched camera keyframes crafted for paid social ads.</p>
+                        <p>Exported across 9:16, 1:1, and 16:9 aspect ratios with safe margins for platform UI overlays.</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="box" data-category="photoshop" data-sub="retouching">
+                <a class="box-link" href="pages/bottle/bottle.html">
+                    <span class="card-tag">Retouching</span>
+                    <img src="images/bottle.jpg" alt="Cosmetics high-end retouching">
+                    <div class="caption">
+                        <h4><i class="fa-solid fa-sparkles" aria-hidden="true"></i> Editorial Beauty Retouching</h4>
+                        <p>Frequency separation skin cleanup, glass reflection control, and studio color consistency across 24 SKUs.</p>
+                        <p>Preserves natural texture and fine detail while meeting strict agency and magazine print standards.</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="box" data-category="branding" data-sub="editorial">
+                <a class="box-link" href="pages/mockup/mockup.html">
+                    <span class="card-tag">Print</span>
+                    <img src="images/mockup.jpg" alt="Architecture monograph layout">
+                    <div class="caption">
+                        <h4><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Exhibition Catalog &amp; Print</h4>
+                        <p>Editorial spread architecture, folio numbering, bilingual captions, and spot-color prepress separation.</p>
+                        <p>Balanced generous whitespace with crisp captions so photography and floor plans stay easy to scan.</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="box" data-category="social" data-sub="ad-creatives">
+                <a class="box-link" href="pages/design/design.html">
+                    <span class="card-tag">Campaign</span>
+                    <img src="images/design.jpg" alt="Seasonal retail ad kit">
+                    <div class="caption">
+                        <h4><i class="fa-solid fa-bullhorn" aria-hidden="true"></i> Seasonal Retail Ad Kit</h4>
+                        <p>High-contrast promotional creatives built for clear value hierarchy, offer badges, and instant mobile legibility.</p>
+                        <p>Structured with reusable layers so marketing teams can swap prices and dates in minutes.</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="box" data-category="motion" data-sub="logo-anim">
+                <a class="box-link" href="pages/3d/3d.html">
+                    <span class="card-tag">Animation</span>
+                    <img src="images/3d.jpg" alt="Studio ident motion frames">
+                    <div class="caption">
+                        <h4><i class="fa-solid fa-play" aria-hidden="true"></i> Studio Ident &amp; Lower Thirds</h4>
+                        <p>Smooth easing curves, emblem reveals, and broadcast lower-thirds for documentaries and product demos.</p>
+                        <p>Designed to feel sharp at both 60fps web playback and low-bitrate mobile previews.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="portfolio-more-controls">
+                <a href="pages/articles.html" class="view-more-btn" id="viewMoreCards">View More</a>
+            </div>
+        </div>
+    </section>
+    <!-- End Portfolio -->
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+        <div class="search-box">
+            <i class="fas fa-search" aria-hidden="true"></i>
+            <input type="text" id="searchInput" placeholder="Search portfolio projects (e.g. Branding, Motion, Photoshop)..." autocomplete="off">
+            <button type="button" id="searchClose" aria-label="Close search">&times;</button>
+        </div>
+        <p class="search-hint" id="searchHint">Type to filter portfolio cards instantly — press Esc to close.</p>
+    </div>
+</body>
+</html>
