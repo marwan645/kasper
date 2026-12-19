@@ -51,4 +51,6 @@ Kasper/
 │
 └── README.md
 ```
+<div align="center">
 <sub>© 2026 Marwan · All rights reserved</sub>
+</div>
