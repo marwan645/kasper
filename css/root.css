@@ -1,0 +1,89 @@
+/* Variables */
+:root {
+    --main-color: #1a1412;
+    --transparent-color: #fdf3e7;
+    --section-padding: 100px;
+    --margin: 0px;
+    --third-color: #d97b29;
+    --text-soft: rgba(253, 243, 231, 0.82);
+    --surface-glass: rgba(26, 20, 18, 0.78);
+    --surface-glass-hover: rgba(26, 20, 18, 0.88);
+    --border-subtle: rgba(253, 243, 231, 0.14);
+}
+
+/* Global Rules */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--main-color);
+    background-color: #ffffff;
+    overflow-x: hidden;
+}
+
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Shared Components */
+.main-heading {
+    padding-top: var(--section-padding);
+    padding-bottom: 50px;
+    text-align: center;
+}
+
+.main-heading h2 {
+    font-weight: normal;
+    font-size: 40px;
+    position: relative;
+    text-transform: uppercase;
+    margin-bottom: 45px;
+}
+
+.main-heading h2::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -18px;
+    width: 100px;
+    height: 2px;
+    background-color: var(--main-color);
+}
+
+.main-heading h2::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    border: 2px solid #333333;
+    bottom: -25px;
+    background-color: var(--third-color);
+}
+
+.main-heading p {
+    width: 550px;
+    margin: 0 auto;
+    max-width: 100%;
+    line-height: 2;
+    color: #555555;
+}
