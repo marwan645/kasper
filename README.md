@@ -50,3 +50,5 @@ Kasper/
 ├── pages/
 │
 └── README.md
+```
+<sub>© 2026 Marwan · All rights reserved</sub>
