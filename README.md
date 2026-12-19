@@ -10,8 +10,6 @@ The project brings together a range of creative disciplines, with dedicated sect
 - **Services:** A selection of creative and digital services.
 - **Design:** A look at the visual approach and design principles.
 - **Portfolio:** A collection of creative project examples, including branding, social media, retouching, print, and motion.
-- **Contact:** A section for contact-related content.
-- **About:** An introduction to the project.
 
 ## Technologies & Libraries
 
