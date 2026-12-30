@@ -73,6 +73,7 @@ header .container nav ul li a {
   padding: 20px 18px;
   display: block;
   transition: color 0.25s ease;
+  background: none;
 }
 
 header .container nav ul li a:hover {
@@ -458,6 +459,7 @@ header .container nav i.search {
   display: flex;
   align-items: center;
   gap: 8px;
+  color: var(--third-color);
 }
 
 .portfolio .box .caption p {
@@ -713,3 +715,104 @@ header .container nav i.search {
   text-shadow: 0 1px 10px rgb(0 0 0 / 50%);
 }
 /* End video */
+
+/* About */
+.about {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+  gap: 32px;
+  align-items: center;
+}
+
+.about-image {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.about-image img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.about-image:hover img {
+  transform: scale(1.03);
+}
+
+.about-features {
+  display: grid;
+  gap: 18px;
+}
+
+.feature-card {
+  padding: 20px 22px;
+  border-radius: 10px;
+  background-color: #f8f9fa;
+  border-left: 3px solid #ff8c1a;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background-color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  background-color: #ffffff;
+  border-left-color: #e0760c;
+  box-shadow: 0 12px 26px rgba(15, 20, 26, 0.09);
+}
+
+.feature-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.feature-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background-color: rgba(255, 140, 26, 0.14);
+  color: #ff8c1a;
+  flex-shrink: 0;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.feature-icon svg {
+  width: 17px;
+  height: 17px;
+}
+
+.feature-card:hover .feature-icon {
+  background-color: #ff8c1a;
+  color: #ffffff;
+  transform: scale(1.06);
+}
+
+.feature-card h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #ff8c1a;
+}
+
+.feature-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #55606a;
+  line-height: 1.6;
+}
