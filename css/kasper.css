@@ -77,7 +77,6 @@ header .container nav ul li a {
 
 header .container nav ul li a:hover {
   color: var(--third-color);
-  transition: 0.5s;
 }
 
 header .search-btn {
@@ -459,8 +458,6 @@ header .container nav i.search {
   display: flex;
   align-items: center;
   gap: 8px;
-  color: var(--third-color);
-  padding: 2px;
 }
 
 .portfolio .box .caption p {
@@ -716,62 +713,3 @@ header .container nav i.search {
   text-shadow: 0 1px 10px rgb(0 0 0 / 50%);
 }
 /* End video */
-
-/* Start About */
-.about .about-content {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: center;
-  margin-top: 40px;
-}
-
-.about .image img {
-  width: 700px;
-  object-fit: cover;
-  margin-left: 20px;
-  border-radius: 10px;
-}
-
-.about .about-grid {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-}
-
-.about .about-box {
-  padding: 20px 22px;
-  border-top: 3px solid var(--third-color);
-  border-radius: 8px;
-  line-height: 2;
-  width: 700px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
-  background-color: var(--text-soft);
-}
-
-.about .about-box:hover {
-  transform: translateY(-2px);
-  border-color: rgb(255 122 0 / 45%);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
-  transition: 0.5s;
-}
-
-.about .about-box h3 {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin: 0 0 8px 0;
-  font-size: 18px;
-  font-weight: 600;
-  color: var(--third-color);
-}
-
-.about .about-box h3 .icon {
-  padding-right: 3px;
-  font-size: 18px;
-}
-
-.about .about p {
-  font-size: 14px;
-  line-height: 1.75;
-}
-/* End About */
